@@ -308,7 +308,7 @@ cron.schedule(`0 ${AUTO_FILL_HOUR} * * *`, async () => {
       // avisar al empleado por WhatsApp si está en la lista y el cliente está listo
       try {
         const chatId = `${phone}@c.us`;
-        await client.sendMessage(chatId, `⏰ Aviso: No detectamos fichaje hoy. Se ha registrado automáticamente ${DEFAULT_WORK_HOURS}h para la fecha ${today}.");
+        await client.sendMessage(chatId, `⏰ Aviso: No detectamos fichaje hoy. Se ha registrado automáticamente ${DEFAULT_WORK_HOURS}h para la fecha ${today}.`);
       } catch (e) { console.log('No se pudo enviar aviso al usuario', phone, e); }
     }
   }
